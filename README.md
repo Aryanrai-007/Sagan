@@ -1,10 +1,10 @@
-# SatQueryX
+# SAGAN
 https://satquery-ai-tau-seven.vercel.app/
 **Interactive Vision-Language Assistant for Multimodal Remote Sensing Image Analysis through Text Queries**
 
 ## SIH2026 requirement coverage
 
-| Requirement | SatQueryX implementation |
+| Requirement |SAGAN implementation |
 |---|---|
 | Single-image VQA | `rs_vqa` specialist + BigEarthNet.txt/RSVQA evaluation |
 | Additional single-image task | captioning and text-guided grounding |
